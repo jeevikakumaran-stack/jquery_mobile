@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Part 7 - Custom Theme</title>
+
+    <!-- jQuery Mobile CSS -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+
+    <!-- jQuery and jQuery Mobile JS -->
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <!-- ✅ Your Custom Theme -->
+    <style>
+        body {
+            background: #eef7ff;
+        }
+        .ui-page {
+            background-color: #d6ecff !important;
+        }
+        .ui-btn {
+            background: #0077cc !important;
+            color: #ffffff !important;
+            border-radius: 10px;
+        }
+        h3 {
+            color: #004466;
+        }
+    </style>
+</head>
+
+<body>
+
+<div data-role="page" id="page7">
+
+    <div data-role="header" data-theme="b">
+        <h1>Part 7 Design UI</h1>
+        <a href="index.html" data-role="button" data-icon="home">Home</a>
+    </div>
+
+    <div data-role="content">
+        <h3>Customized Theme Layout</h3>
+        <p>This page includes a simple theme with new background and button styles.</p>
+        
+        <ul data-role="listview" data-inset="true">
+            <li>Light Blue Background</li>
+            <li>Rounded Buttons</li>
+            <li>Improved Readability</li>
+        </ul>
+
+        <a href="ojquery-part8.html" data-role="button" data-icon="arrow-r">Go to Part 8</a>
+    </div>
+
+    <div data-role="footer" data-position="fixed" data-theme="b">
+        <h4>© JEEVIKA KUMARAN – 10DIT23F2020</h4>
+    </div>
+
+</div>
+
+</body>
+</html>

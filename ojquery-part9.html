@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Part 9 - jQuery Mobile Slider</title>
+
+    <!-- jQuery Mobile CSS -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+
+    <!-- jQuery and jQuery Mobile JS -->
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <!-- ✅ Custom Theme -->
+    <style>
+        body {
+            background: #eef7ff;
+        }
+        .ui-page {
+            background-color: #d6ecff !important;
+        }
+        .ui-btn {
+            background: #005c99 !important;
+            color: white !important;
+            border-radius: 12px;
+        }
+        h3 {
+            color: #002a44;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div data-role="page" id="page9">
+
+    <div data-role="header" data-theme="b">
+        <h1>Part 9</h1>
+        <a href="index.html" data-role="button" data-icon="home">Home</a>
+    </div>
+
+    <div data-role="content">
+        <h3>Slider Component</h3>
+
+        <label for="slider-1">Adjust Value:</label>
+        <input type="range" name="slider-1" id="slider-1" min="0" max="100" value="50">
+
+        <p>Slide the bar to change value. Useful for settings like volume or brightness.</p>
+
+        <a href="index.html" data-role="button" data-icon="check">Finish</a>
+    </div>
+
+    <div data-role="footer" data-position="fixed" data-theme="b">
+        <h4>© JEEVIKA KUMARAN – 10DIT23F2020</h4>
+    </div>
+
+</div>
+
+</body>
+</html>

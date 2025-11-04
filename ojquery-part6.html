@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Mobile Part 6</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- jQuery Mobile CDN -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <!-- Custom Theme -->
+    <style>
+        .custom-header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+        }
+        .custom-footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div data-role="page" id="part6">
+
+        <div data-role="header" class="custom-header">
+            <h1>Part 6 - List with Icons</h1>
+            <a href="./index.html" data-icon="home" class="ui-btn-right">Home</a>
+        </div>
+
+        <div data-role="content">
+
+            <p>Now your list comes alive with icons!</p>
+
+            <ul data-role="listview" data-inset="true">
+                <li><a href="ojquery-part5.html" data-icon="arrow-l">Back to Part 5</a></li>
+                <li><a href="ojquery-part7.html" data-icon="arrow-r">Go to Part 7</a></li>
+                <li><a href="#" data-icon="star">Favorite Example</a></li>
+                <li><a href="#" data-icon="info">Information Example</a></li>
+            </ul>
+
+        </div>
+
+        <div data-role="footer" data-position="fixed" class="custom-footer">
+            <h4>© JEEVIKA KUMARAN – 10DIT23F2020</h4>
+        </div>
+
+    </div>
+
+</body>
+</html>
